@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">AeroAlert</string>
+
+        <string name="status_live">● LIVE TELEMETRY FEED (RECEIVING…)</string>
+        <string name="status_critical">⚠ CRITICAL ALERT RECEIVED</string>
+        <string name="location_fmt">Location: %1$s</string>
+        <string name="confidence_fmt">ResUNet confidence: %1$s</string>
+        <string name="timestamp_fmt">Timestamp: %1$s</string>
+        <string name="na">N/A</string>
+        <string name="open_map">OPEN MAP &amp; NAVIGATE</string>
+        <string name="no_map_or_browser">No maps app or web browser found on this device</string>
+        <string name="satellite_desc">Satellite view of monitored area</string>
+    <string name="mask_desc">ResUNet segmentation mask</string>
+    <string name="show_map">SHOW MAP</string>
+    <string name="show_list">SHOW LIST</string>
+    </resources>

@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView android:id="@+id/detailTitle"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:textSize="24sp" android:textStyle="bold"
+            android:textColor="@color/text_primary" />
+
+        <TextView android:id="@+id/detailCoords"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="16dp" android:textSize="18sp"
+            android:textColor="@color/text_primary" />
+
+        <TextView android:id="@+id/detailConfidence"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="8dp" android:textSize="18sp"
+            android:textColor="@color/ok" />
+
+        <TextView android:id="@+id/detailTime"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="8dp" android:textSize="16sp"
+            android:textColor="@color/text_secondary" />
+
+        <TextView android:id="@+id/detailDesc"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="24dp" android:textSize="16sp"
+            android:textColor="@color/text_primary" />
+
+        <ImageView android:id="@+id/imgMask"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:adjustViewBounds="true"
+            android:contentDescription="@string/mask_desc"
+            android:visibility="gone" />
+
+        <Button android:id="@+id/btnNavigate"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="32dp"
+            android:text="@string/open_map"
+            android:backgroundTint="@color/alert"
+            android:textColor="@color/text_primary" />
+    </LinearLayout>
+</ScrollView>
